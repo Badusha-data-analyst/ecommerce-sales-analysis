@@ -54,7 +54,7 @@ The full rules are in [docs/data_preparation.md](docs/data_preparation.md), and 
 
 ```
 sql/ecommerce_analysis.sql      cleaning and business questions
-data/online_retail.zip          full dataset (unzip before loading)
+data/Online Retail.zip          original dataset from UCI (Excel file)
 dashboard/                      Power BI file
 theme/ocean-theme.json          report theme
 docs/                           cleaning rules and DAX measures
@@ -63,10 +63,10 @@ images/                         dashboard screenshots
 
 ## Try it yourself
 
-1. Unzip `data/online_retail.zip` to get `online_retail.csv`.
+1. Unzip `data/Online Retail.zip` and save the Excel file as `online_retail.csv`, keeping dates like `12/1/2010 8:26`.
 2. Put it in your MySQL `Uploads` folder and run `sql/ecommerce_analysis.sql`.
 3. Open the file in `dashboard/` with Power BI Desktop and click **Refresh**.
 
 ## Data credit
 
-Online Retail dataset by Daqing Chen, [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/352/online+retail), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The CSV here is zipped to keep the repository small.
+Online Retail dataset by Daqing Chen, [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/352/online+retail), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The file here is the original download from UCI.
