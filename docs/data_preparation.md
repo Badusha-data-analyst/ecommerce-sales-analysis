@@ -2,8 +2,8 @@
 
 ## Steps
 
-1. Unzip `data/online_retail.zip`.
-2. Do not open and re-save the CSV in Excel, because it can change the date format.
+1. Unzip `data/Online Retail.zip` and open `Online Retail.xlsx` in Excel.
+2. Format the `InvoiceDate` column as `m/d/yyyy h:mm`, then save as `online_retail.csv`.
 3. Copy the CSV to the MySQL `Uploads` folder and update the path in `sql/ecommerce_analysis.sql`.
 4. Run the script. The raw table is never edited; all cleaning happens in `cleaned_online_retail`.
 5. Open the Power BI file and click **Refresh**.
